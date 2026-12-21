@@ -1,0 +1,279 @@
+{
+  "versi": "1.0",
+  "diperbarui": "22 Desember 2026",
+  "urutan": [
+    ["K06", "K07", "K01", "K08", "K09"],
+    ["K02", "K04", "K10", "K11", "K05"],
+    ["K12", "K13", "K14", "K15", "K16"],
+    ["K17", "K18", "K19", "K20", "K03"]
+  ],
+  "kartu": [
+    {
+      "id": "K01",
+      "tema": "Pinjol",
+      "judul": "Pinjaman cair 5 menit",
+      "teks": "Uang saku tinggal Rp200.000, padahal tugas butuh biaya cetak. Di ponsel muncul iklan: \"Pinjaman cair 5 menit, tanpa jaminan!\"",
+      "pilihan": [
+        { "label": "Pinjam di aplikasi yang tidak dikenal", "dampak": { "harta": 10, "nilai": -10, "ketenangan": -25, "keluarga": -5 }, "akibat": "Uang cair, tapi bunga dan dendanya tidak wajar. Aplikasinya juga minta akses kontak di ponselmu." },
+        { "label": "Cek izin OJK dulu, lalu cari alternatif", "dampak": { "ilmu": 10, "nilai": 5, "ketenangan": 5 }, "akibat": "Ternyata aplikasinya tidak terdaftar. Kamu cari jalan lain: cetak di perpustakaan yang lebih murah." },
+        { "label": "Cerita ke keluarga atau teman, susun anggaran", "dampak": { "keluarga": 10, "ketenangan": 10, "ilmu": 5 }, "akibat": "Orang tua bantu sedikit, dan anggaran sisa bulan ini jadi lebih jelas." }
+      ],
+      "hikmah": "Pinjaman tanpa izin berisiko bunga dan denda tak wajar, penyalahgunaan data pribadi, dan teror penagihan. Cek legalitasnya di OJK sebelum meminjam.",
+      "sumber": "OJK (Kontak 157); Fatwa DSN-MUI No. 117/DSN-MUI/II/2018"
+    },
+    {
+      "id": "K02",
+      "tema": "Judi online",
+      "judul": "Link slot gacor",
+      "teks": "Teman mengirim tautan \"slot gacor\": katanya modal Rp50.000 bisa jadi Rp1.000.000 dalam semalam.",
+      "pilihan": [
+        { "label": "Coba sekali saja", "dampak": { "harta": -20, "nilai": -20, "ketenangan": -10 }, "akibat": "Modalnya habis dalam 10 menit, dan kamu jadi penasaran ingin \"balik modal\"." },
+        { "label": "Tolak, blokir, dan ingatkan teman", "dampak": { "nilai": 10, "keluarga": 5, "ketenangan": 5 }, "akibat": "Temanmu sempat kesal, tapi besoknya dia berterima kasih karena diingatkan." },
+        { "label": "Laporkan lewat kanal aduan resmi pemerintah", "dampak": { "nilai": 10, "ilmu": 5 }, "akibat": "Kamu jadi tahu cara melaporkan konten judi online. Satu tautan berbahaya berkurang." }
+      ],
+      "hikmah": "Maysir (judi) dilarang dalam Islam dan judi online juga ilegal di Indonesia. Janji untung cepat adalah ciri umum penipuan.",
+      "sumber": "QS. Al-Ma'idah: 90; UU ITE (UU No. 1 Tahun 2024)"
+    },
+    {
+      "id": "K03",
+      "tema": "Dana darurat",
+      "judul": "Sisa uang akhir bulan",
+      "teks": "Minggu terakhir bulan ini, ternyata masih ada sisa Rp100.000. Mau diapakan?",
+      "pilihan": [
+        { "label": "Habiskan untuk nongkrong", "dampak": { "harta": -10, "ketenangan": 5 }, "akibat": "Malamnya seru, tapi bulan depan kamu mulai lagi dari nol." },
+        { "label": "Sisihkan Rp50.000 ke dana darurat", "dampak": { "harta": 15, "ketenangan": 5 }, "akibat": "Dana daruratmu bertambah. Bulan depan kamu lebih siap kalau ada kebutuhan mendadak." },
+        { "label": "Belanja barang karena flash sale", "dampak": { "harta": -15, "ketenangan": -5 }, "akibat": "Barangnya datang, tapi ternyata jarang dipakai." }
+      ],
+      "hikmah": "Dana darurat membuat keputusan tidak terburu-buru saat ada kebutuhan mendadak. Hindari israf (berlebih-lebihan).",
+      "sumber": "QS. Al-Isra: 26-27; materi literasi keuangan OJK"
+    },
+    {
+      "id": "K04",
+      "tema": "Infak",
+      "judul": "Teman tertimpa musibah",
+      "teks": "Ada galang dana untuk teman sekelas yang keluarganya tertimpa musibah. Uangmu sedang pas-pasan.",
+      "pilihan": [
+        { "label": "Abaikan saja", "dampak": { "nilai": -10, "keluarga": -5, "harta": 5 }, "akibat": "Uangmu utuh, tapi ada rasa tidak enak setiap bertemu temanmu itu." },
+        { "label": "Infak sesuai kemampuan (Rp10.000)", "dampak": { "nilai": 15, "keluarga": 10, "harta": -5 }, "akibat": "Nominalnya kecil, tapi temanmu merasa tidak sendirian." },
+        { "label": "Bantu menggalang dengan informasi yang jelas dan terbuka", "dampak": { "nilai": 10, "keluarga": 10, "ilmu": 5 }, "akibat": "Kamu bantu bikin laporan dana yang rapi. Lebih banyak orang percaya dan ikut membantu." }
+      ],
+      "hikmah": "Berbagi menguatkan hubungan sosial dan cukup dilakukan sesuai kemampuan. Penggalangan dana perlu jujur dan transparan agar tidak menimbulkan fitnah.",
+      "sumber": "QS. Al-Baqarah: 261; QS. Al-Baqarah: 286"
+    },
+    {
+      "id": "K05",
+      "tema": "Investasi bodong",
+      "judul": "Untung 10% per minggu",
+      "teks": "Ada ajakan investasi: \"Untung 10% per minggu, tanpa risiko! Sudah banyak yang buktikan.\"",
+      "pilihan": [
+        { "label": "Setor Rp500.000", "dampak": { "harta": -25, "nilai": -10, "ketenangan": -10 }, "akibat": "Minggu pertama \"untung\", minggu ketiga aplikasinya hilang bersama uangmu." },
+        { "label": "Cek legalitas dan logikanya, lalu tolak", "dampak": { "ilmu": 10, "harta": 5, "nilai": 5 }, "akibat": "Tidak ada izinnya, dan untung 10% per minggu itu tidak masuk akal. Uangmu selamat." },
+        { "label": "Belajar investasi resmi dari nominal kecil", "dampak": { "ilmu": 10, "harta": 5 }, "akibat": "Kamu mulai belajar dari produk yang berizin dengan nominal kecil dan risiko yang kamu pahami." }
+      ],
+      "hikmah": "Gunakan prinsip 2L dari OJK: legal (punya izin) dan logis (imbal hasilnya masuk akal). Untung tinggi tanpa risiko itu tidak masuk akal.",
+      "sumber": "OJK dan Satgas PASTI (prinsip 2L: legal dan logis)"
+    },
+    {
+      "id": "K06",
+      "tema": "Belanja impulsif",
+      "judul": "Diskon hari pertama",
+      "teks": "Uang saku bulan ini baru masuk: Rp1.500.000. Teman sekos ngajak beli sepatu yang lagi diskon 40%, jadi Rp450.000. Sepatumu yang lama masih bagus.",
+      "pilihan": [
+        { "label": "Beli sekarang, mumpung diskon", "dampak": { "harta": -20, "ketenangan": 5, "nilai": -5 }, "akibat": "Senang sebentar, tapi hampir sepertiga uang saku habis di hari pertama." },
+        { "label": "Bikin anggaran dulu, tunda belinya 3 hari", "dampak": { "harta": 10, "ilmu": 5, "ketenangan": 5 }, "akibat": "Setelah dihitung, ternyata keinginan itu bisa ditunda. Anggaranmu jadi jelas." },
+        { "label": "Beli, tapi pakai jatah uang makan seminggu", "dampak": { "harta": -10, "ketenangan": -10, "nilai": -5 }, "akibat": "Sepatu dapat, tapi seminggu ke depan makan seadanya." }
+      ],
+      "hikmah": "Diskon bukan alasan untuk membeli. Pisahkan kebutuhan dan keinginan, lalu beri jeda 1-3 hari sebelum membeli keinginan.",
+      "sumber": "QS. Al-Isra: 26-27; materi literasi keuangan OJK"
+    },
+    {
+      "id": "K07",
+      "tema": "Ilmu",
+      "judul": "Buku referensi",
+      "teks": "Dosen merekomendasikan buku referensi seharga Rp85.000. Di grup kelas ada yang membagikan PDF bajakannya.",
+      "pilihan": [
+        { "label": "Unduh PDF bajakan saja", "dampak": { "harta": 5, "nilai": -10, "ilmu": 5 }, "akibat": "Gratis, tapi kamu ikut memakai karya orang lain tanpa izin." },
+        { "label": "Cari di perpustakaan kampus atau e-book resmi perpustakaan", "dampak": { "ilmu": 10, "nilai": 5, "harta": 5 }, "akibat": "Bukunya ada di perpustakaan. Ilmunya dapat, uangnya aman." },
+        { "label": "Patungan beli buku asli bareng teman, lalu belajar bareng", "dampak": { "ilmu": 10, "keluarga": 5, "harta": -5 }, "akibat": "Keluar sedikit uang, tapi dapat buku asli dan teman belajar." }
+      ],
+      "hikmah": "Ilmu itu bekal jangka panjang, tapi carilah dengan cara yang halal dan menghargai hak orang lain. Perpustakaan kampus sering jadi jalan paling hemat.",
+      "sumber": "HR. Ibnu Majah (kewajiban menuntut ilmu); UU No. 28 Tahun 2014 tentang Hak Cipta"
+    },
+    {
+      "id": "K08",
+      "tema": "Utang-piutang",
+      "judul": "Teman mau pinjam",
+      "teks": "Teman sekos minta pinjam Rp100.000 untuk bayar kas praktikum. Katanya diganti minggu depan.",
+      "pilihan": [
+        { "label": "Kasih aja, nggak usah dicatat, nggak enak", "dampak": { "keluarga": 5, "harta": -10, "ketenangan": -5 }, "akibat": "Niatnya baik, tapi tanpa catatan rawan lupa dan salah paham." },
+        { "label": "Pinjamkan sesuai kemampuan, catat jumlah dan tanggal kembalinya bersama", "dampak": { "keluarga": 10, "ilmu": 5, "harta": -5, "ketenangan": 5 }, "akibat": "Jelas untuk berdua. Pertemanan aman, uangnya juga jelas." },
+        { "label": "Tolak dengan ketus", "dampak": { "keluarga": -10, "harta": 5, "nilai": -5 }, "akibat": "Uang aman, tapi hubungan di kos jadi canggung." }
+      ],
+      "hikmah": "Menolong teman itu baik. Al-Qur'an menganjurkan utang-piutang dicatat agar tidak ada yang dirugikan, termasuk di antara teman dekat.",
+      "sumber": "QS. Al-Baqarah: 282"
+    },
+    {
+      "id": "K09",
+      "tema": "Menabung",
+      "judul": "Nabung di awal",
+      "teks": "Kakak tingkat cerita: dia selalu menyisihkan tabungan di awal bulan, bukan dari sisa. Uang sakumu masih sekitar Rp1.000.000.",
+      "pilihan": [
+        { "label": "Nabung dari sisa aja nanti", "dampak": { "harta": -5, "ketenangan": -5 }, "akibat": "Biasanya sisa itu... tidak pernah ada." },
+        { "label": "Langsung sisihkan 10% ke tabungan terpisah", "dampak": { "harta": 15, "ketenangan": 5, "ilmu": 5 }, "akibat": "Rp100.000 aman di tabungan, dan kamu tetap bisa hidup normal." },
+        { "label": "Sisihkan 10%, tapi taruh di dompet yang sama", "dampak": { "harta": 5 }, "akibat": "Lebih baik daripada nol, tapi gampang terpakai." }
+      ],
+      "hikmah": "Sisihkan tabungan di awal saat uang masuk dan simpan terpisah dari uang jajan. Kebiasaan kecil yang konsisten lebih penting daripada besar jumlahnya.",
+      "sumber": "Materi literasi keuangan OJK"
+    },
+    {
+      "id": "K10",
+      "tema": "Paylater",
+      "judul": "Bayar nanti aja?",
+      "teks": "Kamu checkout keranjang belanja Rp350.000. Muncul tombol: \"Bayar nanti! Cicilan 0% bulan depan.\"",
+      "pilihan": [
+        { "label": "Pakai paylater, toh bulan depan ada uang", "dampak": { "harta": 5, "ketenangan": -15, "nilai": -5 }, "akibat": "Hari ini ringan, tapi uang saku bulan depan sudah terpotong sebelum diterima." },
+        { "label": "Batalkan dulu, cek apakah memang butuh", "dampak": { "harta": 10, "ilmu": 5, "ketenangan": 5 }, "akibat": "Setelah dipikir semalam, ternyata separuh isi keranjang tidak terlalu perlu." },
+        { "label": "Baca dulu syaratnya: denda telat, biaya admin, riwayat kredit", "dampak": { "ilmu": 10, "ketenangan": 5 }, "akibat": "Ternyata ada biaya admin dan denda harian. Kamu jadi paham risikonya." }
+      ],
+      "hikmah": "Paylater tetap utang. Telat bayar bisa kena denda dan tercatat di riwayat kredit yang dilihat saat kamu mengajukan pinjaman di masa depan.",
+      "sumber": "OJK (Kontak 157)"
+    },
+    {
+      "id": "K11",
+      "tema": "Kesehatan",
+      "judul": "Hemat tapi tumbang",
+      "teks": "Minggu ini tugas menumpuk. Kamu begadang tiap malam dan makan mi instan tiga kali sehari biar hemat.",
+      "pilihan": [
+        { "label": "Lanjut terus, yang penting hemat", "dampak": { "harta": 5, "ketenangan": -15, "ilmu": -5 }, "akibat": "Hemat sedikit, tapi badan drop dan fokus kuliah menurun." },
+        { "label": "Masak sederhana di kos dan atur jam tidur", "dampak": { "ketenangan": 10, "ilmu": 5, "harta": 5 }, "akibat": "Nasi, telur, dan sayur ternyata tetap hemat. Badan lebih segar, tugas lebih cepat selesai." },
+        { "label": "Beli makanan sehat di luar terus", "dampak": { "ketenangan": 5, "harta": -10 }, "akibat": "Badan lebih fit, tapi pengeluaran makan naik cukup banyak." }
+      ],
+      "hikmah": "Hemat jangan sampai mengorbankan kesehatan. Makan cukup dan istirahat juga bagian dari menjaga jiwa (hifzh an-nafs).",
+      "sumber": "HR. Bukhari (badanmu punya hak atasmu); prinsip hifzh an-nafs"
+    },
+    {
+      "id": "K12",
+      "tema": "Gaya hidup",
+      "judul": "Nongkrong tiap minggu",
+      "teks": "Geng kelas ngajak nongkrong di kafe hits tiap malam Minggu. Sekali nongkrong bisa habis Rp75.000.",
+      "pilihan": [
+        { "label": "Ikut tiap minggu, takut dibilang nggak asik", "dampak": { "harta": -15, "keluarga": 5, "ketenangan": -5 }, "akibat": "Seru, tapi Rp300.000 sebulan habis hanya untuk nongkrong." },
+        { "label": "Ikut sesekali, sisanya ajak kumpul atau belajar bareng di kos", "dampak": { "keluarga": 10, "harta": 5, "ketenangan": 5 }, "akibat": "Pertemanan tetap jalan, dompet juga tetap aman." },
+        { "label": "Nggak pernah ikut sama sekali", "dampak": { "harta": 10, "keluarga": -10 }, "akibat": "Uang utuh, tapi kamu mulai merasa jauh dari teman-teman." }
+      ],
+      "hikmah": "Pergaulan itu penting, tapi tidak harus mahal. Tetapkan batas anggaran sosial per bulan dan tawarkan alternatif yang murah.",
+      "sumber": "QS. Al-Isra: 26-27; materi literasi keuangan OJK"
+    },
+    {
+      "id": "K13",
+      "tema": "Dana darurat",
+      "judul": "Kiriman telat",
+      "teks": "Orang tua bilang kiriman bulan ini telat seminggu karena ada keperluan di rumah. Uangmu tinggal Rp150.000.",
+      "pilihan": [
+        { "label": "Diam saja, langsung cari pinjaman online", "dampak": { "ketenangan": -15, "nilai": -5, "keluarga": -5, "harta": 5 }, "akibat": "Masalah hari ini selesai, tapi muncul utang baru yang bikin cemas." },
+        { "label": "Pakai dana darurat dan berhemat seminggu", "dampak": { "ketenangan": 10, "harta": -5, "keluarga": 5 }, "akibat": "Dana darurat menyelamatkanmu. Orang tua lega mendengar kamu baik-baik saja." },
+        { "label": "Telepon orang tua, ngobrol terbuka, lalu atur ulang anggaran", "dampak": { "keluarga": 15, "ketenangan": 5, "ilmu": 5 }, "akibat": "Ngobrol terbuka bikin semuanya lebih ringan. Kalian sepakat cara melewati minggu ini." }
+      ],
+      "hikmah": "Dana darurat ada untuk momen seperti ini. Komunikasi terbuka dengan keluarga membuat masalah lebih ringan daripada dipendam sendiri.",
+      "sumber": "Materi literasi keuangan OJK; prinsip hifzh an-nasl"
+    },
+    {
+      "id": "K14",
+      "tema": "Utang-piutang",
+      "judul": "Utang belum dibayar",
+      "teks": "Sudah lewat dua minggu, teman yang pinjam Rp100.000 belum bayar. Padahal kamu lihat dia baru beli jaket baru.",
+      "pilihan": [
+        { "label": "Sindir dia di grup kelas", "dampak": { "keluarga": -15, "nilai": -5 }, "akibat": "Dia malu dan marah. Uangnya tetap belum kembali." },
+        { "label": "Tanya baik-baik secara pribadi, tawarkan dicicil", "dampak": { "keluarga": 10, "harta": 10, "ketenangan": 5 }, "akibat": "Dia minta maaf dan langsung mencicil Rp50.000." },
+        { "label": "Diamkan saja, tapi kesal terus", "dampak": { "ketenangan": -10, "harta": -5 }, "akibat": "Uang tidak kembali, hati juga tidak tenang." }
+      ],
+      "hikmah": "Menagih utang boleh, asal caranya baik dan tidak mempermalukan. Yang berutang wajib membayar bila mampu, dan yang memberi utang dianjurkan memberi kelonggaran bila temannya kesulitan.",
+      "sumber": "QS. Al-Baqarah: 280; HR. Bukhari dan Muslim"
+    },
+    {
+      "id": "K15",
+      "tema": "Judi online",
+      "judul": "Tebak skor berhadiah",
+      "teks": "Di grup nonton bareng ada yang buka \"tebak skor\": setor Rp20.000, yang tebakannya benar ambil semua uangnya.",
+      "pilihan": [
+        { "label": "Ikut, cuma Rp20.000 kok", "dampak": { "harta": -10, "nilai": -15 }, "akibat": "Tebakanmu meleset. Minggu depan kamu tergoda ikut lagi." },
+        { "label": "Tolak, tapi tetap ikut nonton bareng", "dampak": { "nilai": 10, "keluarga": 5 }, "akibat": "Nobarnya tetap seru tanpa taruhan." },
+        { "label": "Usulkan tebak skor tanpa uang, hadiahnya cuma gengsi", "dampak": { "nilai": 5, "keluarga": 10, "ilmu": 5 }, "akibat": "Ternyata tetap ramai, dan tidak ada yang pulang dengan dompet kosong." }
+      ],
+      "hikmah": "Setor uang lalu pemenang mengambil semuanya adalah bentuk taruhan (maysir), sekecil apa pun nominalnya. Hiburan tetap bisa dinikmati tanpa taruhan.",
+      "sumber": "QS. Al-Ma'idah: 90"
+    },
+    {
+      "id": "K16",
+      "tema": "Ilmu",
+      "judul": "Sertifikat mahal",
+      "teks": "Ada webinar \"Jago Coding dalam 7 Hari\" dengan sertifikat Rp299.000. Di sisi lain, himpunan mahasiswa buka kelas gratis.",
+      "pilihan": [
+        { "label": "Bayar webinar, sertifikatnya keren", "dampak": { "harta": -15, "ilmu": 5 }, "akibat": "Sertifikat dapat, tapi materinya ternyata dasar sekali." },
+        { "label": "Ikut kelas himpunan, lalu latihan bikin proyek sendiri", "dampak": { "ilmu": 15, "keluarga": 5, "harta": 5 }, "akibat": "Kamu dapat ilmu, teman belajar, dan proyek kecil untuk portofolio." },
+        { "label": "Skip dua-duanya, main game aja", "dampak": { "ilmu": -10, "ketenangan": 5 }, "akibat": "Santai sebentar, tapi kesempatan belajar lewat begitu saja." }
+      ],
+      "hikmah": "Kemampuan lebih penting daripada selembar sertifikat. Manfaatkan kelas gratis, perpustakaan, dan komunitas kampus sebelum membayar yang mahal.",
+      "sumber": "Prinsip hifzh al-'aql; HR. Ibnu Majah (kewajiban menuntut ilmu)"
+    },
+    {
+      "id": "K17",
+      "tema": "Pinjol",
+      "judul": "SMS limit disetujui",
+      "teks": "Masuk SMS: \"Selamat! Limit pinjaman Rp5.000.000 Anda sudah disetujui. Klik link ini untuk mencairkan.\" Padahal kamu tidak pernah mengajukan.",
+      "pilihan": [
+        { "label": "Klik link-nya, penasaran", "dampak": { "ketenangan": -20, "harta": -10, "ilmu": -5 }, "akibat": "Link meminta akses kontak dan galeri. Datamu berisiko disalahgunakan." },
+        { "label": "Abaikan dan hapus SMS-nya", "dampak": { "ketenangan": 5, "ilmu": 5 }, "akibat": "Aman. Kamu tidak memberi celah sedikit pun." },
+        { "label": "Laporkan ke OJK, lalu ingatkan keluarga di grup", "dampak": { "ilmu": 10, "keluarga": 10, "nilai": 5 }, "akibat": "Ternyata tantemu juga dapat SMS yang sama. Untung sudah kamu ingatkan." }
+      ],
+      "hikmah": "Tawaran pinjaman lewat SMS atau chat pribadi yang tidak kamu minta adalah ciri umum pinjol ilegal. Jangan klik tautannya dan jangan beri akses kontak atau foto KTP.",
+      "sumber": "OJK (Kontak 157)"
+    },
+    {
+      "id": "K18",
+      "tema": "Investasi bodong",
+      "judul": "Arisan investasi",
+      "teks": "Teman SMA ngajak ikut \"arisan investasi\": setor Rp300.000, ajak 3 orang, dalam sebulan dapat Rp1.200.000.",
+      "pilihan": [
+        { "label": "Ikut dan ajak teman-teman kos", "dampak": { "harta": -20, "keluarga": -15, "nilai": -10 }, "akibat": "Skemanya macet. Uangmu hilang, dan teman-teman yang kamu ajak ikut rugi." },
+        { "label": "Tanya uangnya diputar ke mana, cek legalitas, lalu tolak", "dampak": { "ilmu": 10, "nilai": 5, "harta": 5 }, "akibat": "Ternyata untungnya hanya dari setoran anggota baru. Kamu menolak dengan sopan." },
+        { "label": "Ikut sendiri saja, nggak ajak orang", "dampak": { "harta": -15, "ketenangan": -5 }, "akibat": "Kamu tidak menyeret orang lain, tapi uangmu tetap hilang." }
+      ],
+      "hikmah": "Keuntungan yang bergantung pada perekrutan anggota baru adalah ciri skema ponzi atau piramida. Ingat 2L: legal dan logis.",
+      "sumber": "OJK dan Satgas PASTI (prinsip 2L: legal dan logis)"
+    },
+    {
+      "id": "K19",
+      "tema": "Belanja impulsif",
+      "judul": "Flash sale tengah malam",
+      "teks": "Jam 00.00, notifikasi: \"Flash sale! Gratis ongkir, sisa 3 stok!\" Keranjangmu berisi barang Rp200.000 yang sudah lama kamu incar.",
+      "pilihan": [
+        { "label": "Checkout sekarang sebelum kehabisan", "dampak": { "harta": -15, "ketenangan": -5 }, "akibat": "Besok paginya kamu sadar uang makan minggu ini jadi pas-pasan." },
+        { "label": "Cek pos anggaran \"keinginan\": cukup beli, tidak cukup tunda", "dampak": { "harta": 5, "ilmu": 5, "ketenangan": 5 }, "akibat": "Ternyata belum cukup. Kamu tunda ke bulan depan tanpa menyesal." },
+        { "label": "Matikan notifikasi belanja, lalu tidur", "dampak": { "ketenangan": 10, "harta": 5 }, "akibat": "Tidur nyenyak, dan besok barangnya ternyata masih ada dengan harga yang sama." }
+      ],
+      "hikmah": "Hitung mundur dan tulisan \"sisa stok\" sengaja dibuat untuk mendorong keputusan terburu-buru. Keputusan baik jarang dibuat jam 12 malam.",
+      "sumber": "QS. Al-Isra: 26-27; materi literasi keuangan OJK"
+    },
+    {
+      "id": "K20",
+      "tema": "Berbagi",
+      "judul": "Kue di depan kampus",
+      "teks": "Jumat pagi, ibu penjual kue di depan kampus dagangannya masih banyak. Kamu punya sisa uang jajan Rp30.000.",
+      "pilihan": [
+        { "label": "Lewat saja", "dampak": { "nilai": -5 }, "akibat": "Tidak ada yang berubah, tapi ada kesempatan baik yang terlewat." },
+        { "label": "Beli beberapa kue dan bagikan ke teman sekelas", "dampak": { "nilai": 10, "keluarga": 10, "harta": -5 }, "akibat": "Dagangan ibu itu laku, dan kelasmu pagi itu jadi lebih hangat." },
+        { "label": "Beli secukupnya untuk sarapan sendiri", "dampak": { "nilai": 5, "ketenangan": 5 }, "akibat": "Kamu sarapan, ibu penjual juga terbantu." }
+      ],
+      "hikmah": "Berbagi tidak harus besar. Membeli dagangan orang yang sedang berusaha juga termasuk tolong-menolong dalam kebaikan.",
+      "sumber": "QS. Al-Baqarah: 261; QS. Al-Ma'idah: 2"
+    }
+  ],
+  "tes": [
+    { "soal": "Cara paling tepat mengecek legalitas pinjaman online adalah...", "opsi": ["Melihat jumlah unduhan aplikasinya", "Mengecek daftar resmi OJK atau menghubungi Kontak OJK 157", "Bertanya ke admin aplikasinya", "Melihat ulasan di media sosial"], "benar": 1 },
+    { "soal": "Tawaran investasi \"untung 10% per minggu, tanpa risiko\" sebaiknya...", "opsi": ["Diikuti selagi masih awal", "Dicoba dengan nominal kecil dulu", "Dicurigai karena imbal hasil tinggi tanpa risiko tidak logis", "Diikuti jika teman sudah untung"], "benar": 2 },
+    { "soal": "Dana darurat sebaiknya dipakai untuk...", "opsi": ["Kebutuhan mendadak yang tidak bisa ditunda", "Belanja saat ada diskon besar", "Liburan akhir semester", "Modal mencoba investasi"], "benar": 0 },
+    { "soal": "Waktu terbaik menyisihkan tabungan adalah...", "opsi": ["Dari sisa uang di akhir bulan", "Di awal, saat uang baru masuk", "Hanya saat ada uang lebih", "Setelah semua keinginan terbeli"], "benar": 1 },
+    { "soal": "Paylater pada dasarnya adalah...", "opsi": ["Diskon dari toko", "Hadiah untuk pelanggan setia", "Fitur gratis tanpa konsekuensi", "Utang yang wajib dibayar dan bisa kena denda bila telat"], "benar": 3 }
+  ]
+}
