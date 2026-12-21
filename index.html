@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dompet Bijak - Game Edukasi Keuangan Mahasiswa</title>
+  <meta name="description" content="Game simulasi keputusan keuangan mahasiswa berbasis prinsip kemashlahatan (maqashid syariah).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <!-- Layar pembuka -->
+    <section class="screen active" id="layar-mulai">
+      <div class="hero">
+        <div class="koin k1">Rp</div><div class="koin k2">Rp</div><div class="koin k3">Rp</div>
+        <p class="eyebrow">Game edukasi keuangan mahasiswa</p>
+        <h1>Dompet Bijak</h1>
+        <p class="lead">Sebulan jadi anak kos. 20 keputusan. Yang menang bukan yang paling kaya, tapi yang paling <b>seimbang dan maslahat</b>.</p>
+        <div class="chips" id="chips-indikator"></div>
+      </div>
+      <div class="panel">
+        <h2>Cara main</h2>
+        <ol class="langkah">
+          <li>Baca kartu situasi, lalu pilih satu tindakan.</li>
+          <li>Lihat dampaknya ke lima indikator dan baca hikmahnya.</li>
+          <li>Lulus bulan jika <b>semua indikator minimal 40</b> di akhir kartu ke-20.</li>
+        </ol>
+        <button class="btn utama" id="btn-mulai">Mulai bulan ini</button>
+        <button class="btn garis" id="btn-tes-awal">Cek pemahaman dulu (5 soal)</button>
+        <button class="link" id="btn-sumber">Sumber, disclaimer, dan kredit</button>
+      </div>
+    </section>
+
+    <!-- Layar kartu -->
+    <section class="screen" id="layar-kartu">
+      <header class="topbar">
+        <span id="label-minggu">Minggu 1</span>
+        <span id="label-kartu">Kartu 1/20</span>
+      </header>
+      <div class="progress"><div id="bar-progress"></div></div>
+      <div class="indikator" id="indikator"></div>
+      <article class="kartu" id="kartu">
+        <p class="tema" id="kartu-tema"></p>
+        <h2 id="kartu-judul"></h2>
+        <p id="kartu-teks"></p>
+      </article>
+      <div class="pilihan" id="pilihan"></div>
+    </section>
+
+    <!-- Layar hikmah -->
+    <section class="screen" id="layar-hikmah">
+      <header class="topbar">
+        <span>Hikmah</span>
+        <span id="label-kartu-2"></span>
+      </header>
+      <div class="indikator" id="indikator-2"></div>
+      <article class="kartu hikmah">
+        <p class="tema">Pilihanmu</p>
+        <h2 id="hikmah-pilihan"></h2>
+        <p id="hikmah-akibat"></p>
+        <div class="delta" id="hikmah-delta"></div>
+        <div class="kotak-hikmah">
+          <p class="tema">Hikmah</p>
+          <p id="hikmah-teks"></p>
+          <p class="sumber">Sumber: <span id="hikmah-sumber"></span></p>
+        </div>
+      </article>
+      <button class="btn utama" id="btn-lanjut">Lanjut</button>
+    </section>
+
+    <!-- Layar rapor -->
+    <section class="screen" id="layar-rapor">
+      <div class="rapor-head" id="rapor-head">
+        <p class="eyebrow">Rapor bulan ini</p>
+        <h1 id="rapor-status"></h1>
+        <p id="rapor-sub"></p>
+      </div>
+      <div class="panel">
+        <div class="indikator besar" id="indikator-rapor"></div>
+        <h2>Saran aksi nyata</h2>
+        <ul class="saran" id="rapor-saran"></ul>
+        <details class="riwayat">
+          <summary>Lihat 20 keputusanmu</summary>
+          <ol id="rapor-riwayat"></ol>
+        </details>
+        <button class="btn utama" id="btn-tes-akhir">Cek pemahaman setelah bermain</button>
+        <button class="btn garis" id="btn-ulang">Main lagi</button>
+      </div>
+    </section>
+
+    <!-- Layar cek pemahaman -->
+    <section class="screen" id="layar-tes">
+      <header class="topbar">
+        <span id="tes-judul">Cek pemahaman</span>
+        <span id="tes-nomor"></span>
+      </header>
+      <article class="kartu">
+        <p class="tema">Pilih satu jawaban</p>
+        <h2 id="tes-soal"></h2>
+      </article>
+      <div class="pilihan" id="tes-opsi"></div>
+      <p class="catatan">Jawaban tidak dikirim ke mana pun. Semua hanya ada di browsermu.</p>
+    </section>
+
+    <!-- Layar hasil tes -->
+    <section class="screen" id="layar-hasil-tes">
+      <div class="panel tengah">
+        <p class="eyebrow">Hasil cek pemahaman</p>
+        <div class="skor-besar" id="hasil-skor"></div>
+        <p id="hasil-teks"></p>
+        <ol class="pembahasan" id="hasil-pembahasan"></ol>
+        <button class="btn utama" id="btn-hasil-lanjut">Lanjut</button>
+      </div>
+    </section>
+
+    <!-- Layar sumber -->
+    <section class="screen" id="layar-sumber">
+      <div class="panel">
+        <p class="eyebrow">Tentang game ini</p>
+        <h2>Sumber, disclaimer, dan kredit</h2>
+        <p><b>Disclaimer.</b> Dompet Bijak adalah media belajar. Game ini tidak memproses uang sungguhan, tidak menyediakan layanan keuangan, dan bukan fatwa maupun nasihat investasi. Angka rupiah di kartu hanya ilustrasi. Untuk hukum rinci rujuk ulama dan DSN-MUI; untuk legalitas layanan keuangan rujuk OJK (Kontak 157).</p>
+        <p><b>Privasi.</b> Tanpa login, tanpa iklan, tanpa pembelian dalam game, dan tidak ada data pribadi yang dikumpulkan.</p>
+        <h3>Rujukan utama</h3>
+        <ul class="daftar-sumber">
+          <li>Al-Qur'an: QS. Al-Baqarah: 261, 280, 282, 286; QS. Al-Isra: 26-27; QS. Al-Ma'idah: 2, 90.</li>
+          <li>Al-Ghazali, <i>Al-Mustashfa</i>; Asy-Syatibi, <i>Al-Muwafaqat</i> (maqashid syariah).</li>
+          <li>Fatwa DSN-MUI No. 117/DSN-MUI/II/2018.</li>
+          <li>OJK: POJK No. 76/POJK.07/2016; materi literasi keuangan; Satgas PASTI (prinsip 2L).</li>
+          <li>SNLIK 2026 (OJK, LPS, BPS) sebagaimana dimuat BPS, 22 Agustus 2026.</li>
+          <li>UU No. 27 Tahun 2022 (PDP); UU No. 1 Tahun 2024 (ITE); UU No. 28 Tahun 2014 (Hak Cipta).</li>
+        </ul>
+        <h3>Kredit</h3>
+        <p>Rancangan dan kode: Irgi Riandi, Informatika Universitas Islam Riau, angkatan 2025. Huruf: Plus Jakarta Sans (SIL Open Font License). Semua grafis dibuat dengan CSS.</p>
+        <p class="catatan">Versi <span id="versi"></span>, isi diperbarui <span id="diperbarui"></span>. Isi kartu perlu ditinjau dosen sebelum rilis resmi.</p>
+        <button class="btn utama" id="btn-kembali">Kembali</button>
+      </div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
